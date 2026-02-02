@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #9cb5cb;
+}
+
+header {
+    background-color: #2c3e50;
+    color: rgb(191, 214, 225);
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #2c3e50;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+img {
+    max-width: 100%;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+img{
+    margin-left: 450px;
+}
+#pozaAnimata {
+    width: 300px;
+    position: relative;
+    animation: miscare 6s infinite ease-in-out;
+}
+.anim {
+    width: 300px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.anim3d {
+    width: 300px;
+    animation: rotire3d 6s infinite linear;
+    transform-style: preserve-3d;
+}
+
+.pro3d {
+    width: 300px;
+    animation: pro 5s infinite ease-in-out;
+}
+
